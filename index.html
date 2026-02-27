@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تاریخ جنریٹر - Muhammad Qurban</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&family=Noto+Naskh+Arabic&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="form-section">
+            <h1 class="title">📅 تاریخ جنریٹر</h1>
+            <p class="subtitle">محمد قربان</p>
+            
+            <form id="dateForm">
+                <!-- Islamic Date Section -->
+                <div class="section">
+                    <h2>🕌 اسلامی تاریخ</h2>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>ہجری سال</label>
+                            <select id="islamicYear">
+                                <option value="1440">1440</option>
+                                <option value="1441">1441</option>
+                                <option value="1442">1442</option>
+                                <option value="1443">1443</option>
+                                <option value="1444">1444</option>
+                                <option value="1445" selected>1445</option>
+                                <option value="1446">1446</option>
+                                <option value="1447">1447</option>
+                                <option value="1448">1448</option>
+                                <option value="1449">1449</option>
+                                <option value="1450">1450</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>ہجری مہینہ</label>
+                            <select id="islamicMonth">
+                                <option value="محرم الحرام">محرم</option>
+                                <option value="صفر المظفر">صفر</option>
+                                <option value="ربیع الاول">ربیع الاول</option>
+                                <option value="ربیع الثانی">ربیع الثانی</option>
+                                <option value="جمادی الاولی">جمادی الاولی</option>
+                                <option value="جمادی الثانیہ">جمادی الثانیہ</option>
+                                <option value="رجب المرجب">رجب</option>
+                                <option value="شعبان المعظم" selected>شعبان</option>
+                                <option value="رمضان المبارک">رمضان</option>
+                                <option value="شوال المکرم">شوال</option>
+                                <option value="ذیقعدہ الحرام">ذیقعدہ</option>
+                                <option value="ذیحجjah الحرام">ذیحجjah</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>ہجری تاریخ</label>
+                            <select id="islamicDate">
+                                <option value="1" selected>1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                                <option value="13">13</option>
+                                <option value="14">14</option>
+                                <option value="15">15</option>
+                                <option value="16">16</option>
+                                <option value="17">17</option>
+                                <option value="18">18</option>
+                                <option value="19">19</option>
+                                <option value="20">20</option>
+                                <option value="21">21</option>
+                                <option value="22">22</option>
+                                <option value="23">23</option>
+                                <option value="24">24</option>
+                                <option value="25">25</option>
+                                <option value="26">26</option>
+                                <option value="27">27</option>
+                                <option value="28">28</option>
+                                <option value="29">29</option>
+                                <option value="30">30</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desi Date Section -->
+                <div class="section">
+                    <h2>📜 دسی تاریخ</h2>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>دسی سال</label>
+                            <select id="desiYear">
+                                <option value="2075">2075</option>
+                                <option value="2076">2076</option>
+                                <option value="2077">2077</option>
+                                <option value="2078">2078</option>
+                                <option value="2079">2079</option>
+                                <option value="2080" selected>2080</option>
+                                <option value="2081">2081</option>
+                                <option value="2082">2082</option>
+                                <option value="2083">2083</option>
+                                <option value="2084">2084</option>
+                                <option value="2085">2085</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>دسی مہینہ</label>
+                            <select id="desiMonth">
+                                <option value="چیت">چیت</option>
+                                <option value="ویساکھ">ویساکھ</option>
+                                <option value="جیٹھ">جیٹھ</option>
+                                <option value="ہاڑھ">ہاڑھ</option>
+                                <option value="ساون">ساون</option>
+                                <option value="بھادوں">بھادوں</option>
+                                <option value="اسو">اسو</option>
+                                <option value="کاتک">کاتک</option>
+                                <option value="مگھر">مگھر</option>
+                                <option value="پوھ" selected>پوھ</option>
+                                <option value="ماگھ">ماگھ</option>
+                                <option value="پھاگن">پھاگن</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>دسی تاریخ</label>
+                            <select id="desiDate">
+                                <option value="1" selected>1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                                <option value="13">13</option>
+                                <option value="14">14</option>
+                                <option value="15">15</option>
+                                <option value="16">16</option>
+                                <option value="17">17</option>
+                                <option value="18">18</option>
+                                <option value="19">19</option>
+                                <option value="20">20</option>
+                                <option value="21">21</option>
+                                <option value="22">22</option>
+                                <option value="23">23</option>
+                                <option value="24">24</option>
+                                <option value="25">25</option>
+                                <option value="26">26</option>
+                                <option value="27">27</option>
+                                <option value="28">28</option>
+                                <option value="29">29</option>
+                                <option value="30">30</option>
+                                <option value="31">31</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- English Date Section -->
+                <div class="section">
+                    <h2>🌍 انگریزی تاریخ</h2>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>سال</label>
+                            <select id="englishYear">
+                                <option value="2020">2020</option>
+                                <option value="2021">2021</option>
+                                <option value="2022">2022</option>
+                                <option value="2023">2023</option>
+                                <option value="2024">2024</option>
+                                <option value="2025" selected>2025</option>
+                                <option value="2026">2026</option>
+                                <option value="2027">2027</option>
+                                <option value="2028">2028</option>
+                                <option value="2029">2029</option>
+                                <option value="2030">2030</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>مہینہ</label>
+                            <select id="englishMonth">
+                                <option value="جنوری">جنوری</option>
+                                <option value="فروری" selected>فروری</option>
+                                <option value="مارچ">مارچ</option>
+                                <option value="اپریل">اپریل</option>
+                                <option value="مئی">مئی</option>
+                                <option value="جون">جون</option>
+                                <option value="جولائی">جولائی</option>
+                                <option value="اگست">اگست</option>
+                                <option value="ستمبر">ستمبر</option>
+                                <option value="اکتوبر">اکتوبر</option>
+                                <option value="نومبر">نومبر</option>
+                                <option value="دسمبر">دسمبر</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>تاریخ</label>
+                            <select id="englishDate">
+                                <option value="1" selected>1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                                <option value="13">13</option>
+                                <option value="14">14</option>
+                                <option value="15">15</option>
+                                <option value="16">16</option>
+                                <option value="17">17</option>
+                                <option value="18">18</option>
+                                <option value="19">19</option>
+                                <option value="20">20</option>
+                                <option value="21">21</option>
+                                <option value="22">22</option>
+                                <option value="23">23</option>
+                                <option value="24">24</option>
+                                <option value="25">25</option>
+                                <option value="26">26</option>
+                                <option value="27">27</option>
+                                <option value="28">28</option>
+                                <option value="29">29</option>
+                                <option value="30">30</option>
+                                <option value="31">31</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day Selection -->
+                <div class="section">
+                    <h2>📆 دن منتخب کریں</h2>
+                    <div class="input-row">
+                        <div class="input-group" style="grid-column: 1 / -1;">
+                            <label>دن</label>
+                            <select id="dayName">
+                                <option value="پیر">پیر</option>
+                                <option value="منگل">منگل</option>
+                                <option value="بدھ">بدھ</option>
+                                <option value="جمعرات">جمعرات</option>
+                                <option value="جمعہ">جمعہ</option>
+                                <option value="ہفتہ" selected>ہفتہ</option>
+                                <option value="اتوار">اتوار</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fixed Admin Name -->
+                <div class="admin-section">
+                    <p class="admin-name">منتظم: <span>محمد قربان</span></p>
+                </div>
+
+                <button type="button" id="generateBtn" class="generate-btn">🎨 تصویر بنائیں</button>
+            </form>
+        </div>
+
+        <!-- Preview Section -->
+        <div class="preview-section">
+            <h2>📷 پیش نظارہ</h2>
+            <div id="certificate" class="certificate">
+                <div class="cert-border">
+                    <div class="cert-inner">
+                        <!-- Header with Admin Name -->
+                        <div class="cert-header">
+                            <h1 class="cert-title">محمد قربان</h1>
+                            <p class="cert-subtitle">تاریخ جنریٹر</p>
+                        </div>
+                        
+                        <div class="date-container">
+                            <div class="date-row">
+                                <span class="date-label">تاریخ ہجری:</span>
+                                <span id="certIslamicDate" class="date-value">7 شعبان 1445</span>
+                            </div>
+                            
+                            <div class="date-row">
+                                <span class="date-label">تاریخ دسی:</span>
+                                <span id="certDesiDate" class="date-value">7 پوھ 2080</span>
+                            </div>
+                            
+                            <div class="date-row">
+                                <span class="date-label">تاریخ انگریزی:</span>
+                                <span id="certEnglishDate" class="date-value">7 February 2025</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Day at bottom -->
+                        <div class="day-section">
+                            <span id="certDay" class="day-value">ہفتہ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="downloadBtn" class="download-btn" style="display: none;">💾 تصویر ڈاؤنلوڈ کریں</button>
+        </div>
+    </div>
+
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

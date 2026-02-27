@@ -1,0 +1,495 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Jameel Noori Nastaleeq', 'Urdu Typesetting', Georgia, serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    min-height: 100vh;
+    padding: 15px;
+    color: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* Form Section Styles */
+.form-section {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    height: fit-content;
+}
+
+.title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 5px;
+    background: linear-gradient(90deg, #f5af19, #f12711, #f5af19);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 3s linear infinite;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #e0e0e0;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+@keyframes shine {
+    to {
+        background-position: 200% center;
+    }
+}
+
+.section {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-right: 4px solid #f5af19;
+}
+
+.section h2 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    color: #f5af19;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.input-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.input-group {
+    margin-bottom: 10px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    color: #ccc;
+}
+
+.input-group select {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 1rem;
+    font-family: inherit;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.3);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.input-group select:hover,
+.input-group select:focus {
+    border-color: #f5af19;
+    outline: none;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.input-group select option {
+    background: #1a1a2e;
+    color: #fff;
+    padding: 8px;
+}
+
+.admin-section {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(135deg, rgba(245, 175, 25, 0.2), rgba(241, 39, 17, 0.2));
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border: 2px solid rgba(245, 175, 25, 0.5);
+}
+
+.admin-name {
+    font-size: 1.1rem;
+    color: #fff;
+}
+
+.admin-name span {
+    color: #f5af19;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.generate-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2rem;
+    font-family: inherit;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #f5af19, #f12711);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(241, 39, 17, 0.4);
+}
+
+.generate-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(241, 39, 17, 0.5);
+}
+
+.generate-btn:active {
+    transform: translateY(-1px);
+}
+
+/* Preview Section Styles */
+.preview-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: sticky;
+    top: 20px;
+}
+
+.preview-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #f5af19;
+}
+
+/* Beautiful Certificate Design - Simple & Clean */
+.certificate {
+    width: 100%;
+    max-width: 450px;
+    background: linear-gradient(145deg, #fffdf5, #fff9e6);
+    border-radius: 15px;
+    padding: 0;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #d4af37;
+}
+
+.cert-border {
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.cert-inner {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 20px 20px 50px 20px;
+}
+
+/* Header with Admin Name */
+.cert-header {
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #d4af37;
+}
+
+.cert-title {
+    font-size: 1.8rem;
+    color: #2c1810;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.cert-subtitle {
+    font-size: 1rem;
+    color: #8b6914;
+}
+
+.date-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.date-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 15px;
+    background: rgba(245, 175, 25, 0.08);
+    border-radius: 8px;
+    border-right: 3px solid #d4af37;
+}
+
+.date-label {
+    font-size: 0.95rem;
+    color: #8b6914;
+    font-weight: 600;
+    min-width: 100px;
+}
+
+.date-value {
+    font-size: 1.1rem;
+    color: #2c1810;
+    font-weight: bold;
+    flex: 1;
+    text-align: left;
+}
+
+/* Day at bottom - compact */
+.day-section {
+    text-align: center;
+    padding: 12px;
+    background: rgba(201, 162, 39, 0.1);
+    border-radius: 8px;
+    border: 1px dashed #d4af37;
+    margin-top: 10px;
+    margin-bottom: 100px;
+}
+
+.day-value {
+    font-size: 1.5rem;
+    color: #b8860b;
+    font-weight: bold;
+}
+
+/* Corner ornaments removed - simple design */
+.corner {
+    display: none;
+}
+
+.ornament {
+    display: none;
+}
+
+.date-icon {
+    display: none;
+}
+
+.cert-footer {
+    display: none;
+}
+
+.day-label {
+    display: none;
+}
+
+.header-icon {
+    display: none;
+}
+
+.download-btn {
+    margin-top: 20px;
+    padding: 12px 35px;
+    font-size: 1.1rem;
+    font-family: inherit;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(76, 175, 80, 0.4);
+}
+
+.download-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 35px rgba(76, 175, 80, 0.5);
+}
+
+/* Large screens (PC) */
+@media (min-width: 1200px) {
+    .container {
+        gap: 40px;
+    }
+    
+    .form-section {
+        padding: 35px;
+    }
+    
+    .certificate {
+        max-width: 500px;
+    }
+    
+    .date-value {
+        font-size: 1.3rem;
+    }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .preview-section {
+        position: static;
+        order: -1;
+    }
+    
+    .certificate {
+        max-width: 400px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    html {
+        font-size: 14px;
+    }
+    
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        gap: 15px;
+    }
+    
+    .form-section {
+        padding: 15px;
+        border-radius: 15px;
+    }
+    
+    .title {
+        font-size: 1.5rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .section {
+        padding: 12px;
+        margin-bottom: 12px;
+    }
+    
+    .section h2 {
+        font-size: 1.1rem;
+    }
+    
+    .input-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+    
+    .input-group select {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+    
+    .certificate {
+        max-width: 100%;
+        border-radius: 20px;
+    }
+    
+    .cert-border {
+        margin: 15px;
+        padding: 8px;
+    }
+    
+    .cert-inner {
+        padding: 18px 15px;
+    }
+    
+    .date-row {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+    
+    .date-label {
+        font-size: 0.85rem;
+        min-width: 80px;
+    }
+    
+    .date-value {
+        font-size: 1rem;
+    }
+    
+    .day-value {
+        font-size: 1.6rem;
+    }
+    
+    .admin-text {
+        font-size: 1rem;
+        padding: 8px 15px;
+    }
+    
+    .generate-btn {
+        padding: 12px;
+        font-size: 1.1rem;
+    }
+    
+    .download-btn {
+        padding: 10px 25px;
+        font-size: 1rem;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 380px) {
+    html {
+        font-size: 13px;
+    }
+    
+    .cert-inner {
+        padding: 15px 12px;
+    }
+    
+    .date-value {
+        font-size: 0.95rem;
+    }
+    
+    .day-value {
+        font-size: 1.4rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    body {
+        background: #fff;
+    }
+    
+    .form-section,
+    .preview-section h2,
+    .download-btn {
+        display: none;
+    }
+    
+    .preview-section {
+        position: static;
+        width: 100%;
+    }
+    
+    .certificate {
+        box-shadow: none;
+        max-width: 100%;
+        page-break-inside: avoid;
+    }
+}
